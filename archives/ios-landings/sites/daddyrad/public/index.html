@@ -17,8 +17,9 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"DaddyRad","url":"https://daddyrad.com/","description":"Understand storage, processes, agents, browsing and your network in one native Mac app. Review the evidence before taking action."}
 </script>
 <meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="/workbench.css">
 <style>
-:root{--black:#000;--ink:#f2f8f3;--muted:#a8bdb0;--mint:#6bd29c;--mint-soft:#c4e6d2;--coral:#e67366;--cyan:#52c4cf;--blue:#72a6e5;--amber:#e0ad4c;--line:rgba(196,230,210,.18);--panel:#0b110e;--max:1160px}
+:root{--black:#000;--ink:#f2f8f3;--muted:#a8bdb0;--mint:#6bd29c;--mint-soft:#c4e6d2;--line:rgba(196,230,210,.18);--panel:#0b110e;--max:1160px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--black);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;line-height:1.5;font-size:16px}
 a{color:inherit;text-decoration:none}
@@ -30,42 +31,12 @@ a:focus-visible{outline:2px solid var(--mint);outline-offset:5px;border-radius:4
 .site-header nav{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:14px}
 .site-header nav a{transition:color .2s ease;min-height:44px;display:inline-flex;align-items:center}
 .site-header nav a:hover{color:var(--mint)}
-.hero{padding-block:96px 80px;text-align:center}
+.hero{padding-block:76px 56px;text-align:center}
 .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint);margin:0 0 22px}
-h1{font-weight:650;letter-spacing:-.055em;line-height:.97;margin:0 auto 24px;font-size:clamp(3.4rem,7vw,6.2rem);max-width:820px}
-h1 em{font-style:normal;color:var(--mint)}
+h1{font-weight:650;letter-spacing:-.055em;line-height:.97;margin:0 auto 24px;font-size:clamp(3.4rem,6.5vw,5.5rem);max-width:1020px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--mint);white-space:nowrap}
 .hero-lede{font-size:20px;color:var(--muted);max-width:620px;margin:0 auto;line-height:1.6}
-.apps{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-block:24px 96px}
-.app-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:30px;background:var(--panel);position:relative;min-height:220px;transition:border-color .2s ease}
-a.app-card:hover{border-color:rgba(107,210,156,.45)}
-.app-card .feature-number{color:var(--mint);font-size:12px;font-weight:700;letter-spacing:.12em;margin-bottom:40px}
-.app-card h2{font-size:30px;letter-spacing:-.04em;margin:0 0 8px;font-weight:650}
-.app-card p{color:var(--muted);margin:0 0 20px;max-width:420px}
-.app-meta{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:12px}
-.status{padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);font-weight:600}
-.status.live{color:#07100a;background:var(--mint);border-color:var(--mint)}
-.app-domain{margin-left:auto;color:var(--mint-soft);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
-.app-card.coral .feature-number{color:var(--coral)}
-.app-card.cyan .feature-number{color:var(--cyan)}
-.app-card.blue .feature-number{color:var(--blue)}
-.app-card.amber .feature-number{color:var(--amber)}
-.principles{border-top:1px solid var(--line);padding-block:72px}
-.principles dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:0}
-.principles dt{font-weight:650;font-size:18px;margin-bottom:9px}
-.principles dd{margin:0;color:var(--muted);font-size:15px}
-.chooser{border-top:1px solid var(--line);padding-block:64px}
-.chooser h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.04em;line-height:1.15;margin:0 0 16px;font-weight:650}
-.chooser>p{max-width:680px;color:var(--muted);margin:0 0 32px}
-.chooser dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 48px}
-.chooser dt{font-size:19px;font-weight:650;margin-bottom:10px}
-.chooser dd{margin:0;color:var(--muted);max-width:52ch}
-.chooser a{color:var(--mint-soft);text-decoration:underline;text-underline-offset:4px}
-.chooser .reading-note{margin:32px 0 0;font-size:15px}
-.site-footer{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-block:30px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
-.site-footer a{color:var(--mint-soft);text-decoration:underline;text-underline-offset:3px}
-.footer-capture{flex:1 1 300px;min-width:260px;color:var(--ink)}
-.site-footer p{margin:0}
-@media(max-width:800px){.apps{grid-template-columns:1fr}.principles dl,.chooser dl{grid-template-columns:1fr;gap:25px}.site-header nav a{display:none}.hero{padding-block:64px 56px}h1{font-size:clamp(2.9rem,13vw,4rem)}.site-footer{align-items:flex-start;flex-direction:column}.footer-capture{width:100%}}
+@media(max-width:800px){.site-header nav a{display:none}.hero{padding-block:64px 48px}h1{font-size:clamp(2.9rem,13vw,4rem)}}
 
 fleet-footer-extension{--fleet-footer-canvas:var(--black);--fleet-footer-lower:var(--panel);--fleet-footer-border:var(--line);--fleet-footer-focus:var(--mint-soft)}
 .precise-series-footer{min-width:0;color:var(--ink);font-size:15px}
@@ -84,8 +55,8 @@ fleet-footer-extension:not(:defined){display:block;padding:32px max(24px,calc((1
 <header class="site-header shell">
   <span class="brand"><span class="brand-mark">D</span>DaddyRad</span>
   <nav>
+    <a href="#choose">See how it works</a>
     <a href="#apps">Workspaces</a>
-    <a href="#choose">What you can do</a>
     <a href="#principles">Principles</a>
   </nav>
 </header>
@@ -93,47 +64,82 @@ fleet-footer-extension:not(:defined){display:block;padding:32px max(24px,calc((1
   <section class="hero">
     <p class="eyebrow">One native Mac app</p>
     <h1>Know what is happening <em>on your Mac.</em></h1>
-    <p class="hero-lede">DaddyRad brings storage, performance, coding agents, browsing and network insight into one workspace. See the evidence, then decide what to do.</p>
+    <p class="hero-lede">Storage, performance, coding agents, browsing and Wi-Fi in one native workspace.</p>
+    <a class="hero-action" href="#choose">See the demo <span aria-hidden="true">↓</span></a>
   </section>
-  <section class="apps" id="apps" aria-label="DaddyRad workspaces">
-    <article class="app-card coral">
-      <span class="feature-number">01 · STORAGE</span>
-      <h2>Find what takes space.</h2>
-      <p>Explore real storage culprits, inspect cleanup candidates and review measured results before making room.</p>
-    </article>
-    <article class="app-card">
-      <span class="feature-number">02 · PERFORMANCE</span>
-      <h2>Understand the load.</h2>
-      <p>Inspect processes and resource use to diagnose a slow Mac, then review a process before choosing to stop it.</p>
-    </article>
-    <article class="app-card cyan">
-      <span class="feature-number">03 · AGENTS &amp; BROWSER</span>
-      <h2>See your activity.</h2>
-      <p>Inspect coding-agent context and browsing activity, and manage site blocking from the same app.</p>
-    </article>
-    <article class="app-card blue">
-      <span class="feature-number">04 · NETWORK</span>
-      <h2>Check your connection.</h2>
-      <p>See your Wi-Fi link and live traffic, then run an internet test when you need one.</p>
-    </article>
+  <section class="workbench" id="choose" aria-labelledby="choose-heading">
+    <div class="workbench-heading">
+      <h2 id="choose-heading">Make room on your Mac.</h2>
+      <p>A real scan and cleanup of a test cache in the Mac app.</p>
+    </div>
+    <div class="workbench-controls" data-workbench-controls hidden>
+      <button type="button" id="tab-scan" aria-controls="step-scan"><span aria-hidden="true">01</span> Find</button>
+      <button type="button" id="tab-review" aria-controls="step-review"><span aria-hidden="true">02</span> Review</button>
+      <button type="button" id="tab-result" aria-controls="step-result"><span aria-hidden="true">03</span> Result</button>
+    </div>
+    <div class="workbench-scenes">
+      <article class="workbench-scene" id="step-scan" data-step="scan">
+        <div class="scene-copy">
+          <span class="scene-label">Overview</span>
+          <h3>Find what takes space.</h3>
+          <p>Start with <strong>Find storage culprits</strong> to see what you could clean up.</p>
+        </div>
+        <div class="scene-visual">
+          <img src="/workbench/scan.webp" alt="The daddyrad overview with the Find storage culprits button beside startup disk usage." width="1360" height="415" decoding="async">
+        </div>
+      </article>
+      <article class="workbench-scene" id="step-review" data-step="review">
+        <div class="scene-copy">
+          <span class="scene-label">Quick Cleanup</span>
+          <h3>Review what goes.</h3>
+          <p>See each item's measured size. Review worktrees and project dependencies before selecting them.</p>
+        </div>
+        <div class="scene-visual">
+          <img src="/workbench/review.webp" alt="Quick Cleanup with a selected npm cache and its measured size." width="1360" height="580" loading="lazy" decoding="async">
+          <img src="/workbench/review-action.webp" alt="The Clean recommended caches button beside the selected total." width="1360" height="134" loading="lazy" decoding="async">
+        </div>
+      </article>
+      <article class="workbench-scene" id="step-result" data-step="result">
+        <div class="scene-copy">
+          <span class="scene-label">Cleanup complete</span>
+          <h3>See how much came back.</h3>
+          <p>The app reports the change in free space after cleanup. This test scan freed <strong>1.21 GB</strong>.</p>
+        </div>
+        <div class="scene-visual">
+          <img src="/workbench/result.webp" alt="The daddyrad cleanup receipt showing 1.21 GB more free space after removing one test cache." width="1360" height="596" loading="lazy" decoding="async">
+        </div>
+      </article>
+    </div>
+    <p class="release-note">Public download in preparation.</p>
   </section>
-  <section class="chooser" id="choose" aria-labelledby="choose-heading">
-    <h2 id="choose-heading">Start with a question.</h2>
-    <p>Follow the evidence across your Mac, from a full disk to a busy process or a connection that feels slow.</p>
-    <dl>
-      <div><dt>What is filling my disk?</dt><dd>Explore the space used by projects, caches and other large paths. Inspect candidates before cleanup and see the measured result.</dd></div>
-      <div><dt>What is using resources?</dt><dd>Inspect processes and resource use. A busy process is a clue, so review it before deciding whether to stop it.</dd></div>
-      <div><dt>What are my agents and browser doing?</dt><dd>Explore coding-agent context and browser activity, and choose which sites to block.</dd></div>
-      <div><dt>Is it my Wi-Fi or the internet?</dt><dd>Inspect the Wi-Fi link and live traffic, and run an on-demand internet test for another view of the connection.</dd></div>
-    </dl>
-    <p class="reading-note">The unified app is being prepared for public release. A public download is not available yet.</p>
+  <section class="workspaces" id="apps" aria-labelledby="apps-heading">
+    <h2 id="apps-heading">More ways to check your Mac</h2>
+    <ul class="workspace-list">
+      <li>
+        <div class="workspace-symbol symbol-performance" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Performance</h3>
+        <p>Find what’s using CPU or RAM.</p>
+      </li>
+      <li>
+        <div class="workspace-symbol symbol-agents" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3>Agents</h3>
+        <p>Inspect coding agent usage and context.</p>
+      </li>
+      <li>
+        <div class="workspace-symbol symbol-browser" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3>Browser</h3>
+        <p>Review activity and schedule site blocks.</p>
+      </li>
+      <li>
+        <div class="workspace-symbol symbol-network" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h3>Network</h3>
+        <p>Check Wi-Fi signal, traffic and internet speed.</p>
+      </li>
+    </ul>
   </section>
-  <section class="principles" id="principles">
-    <dl>
-      <div><dt>Local-first</dt><dd>Start with evidence on your Mac. Inspect evidence from your Mac and review the relevant privacy and permission boundaries.</dd></div>
-      <div><dt>Measured, not guessed</dt><dd>Every claim comes from a capture you can inspect. Absent evidence is shown as absent.</dd></div>
-      <div><dt>Review before action</dt><dd>DaddyRad diagnoses and surfaces candidates; stopping a process or deleting a file is always your call.</dd></div>
-    </dl>
+  <section class="principles" id="principles" aria-labelledby="principles-heading">
+    <h2 id="principles-heading">Your Mac. Your call.</h2>
+    <p>Measurements start on your Mac. You review the evidence before deleting files or stopping a process.</p>
   </section>
 </main>
 <fleet-footer-extension data-fleet-footer-project="daddyrad" product-name="DaddyRad" signature-name="DaddyRad" theme="dark" surface="landing" art-src="/footer-art/daddyrad.webp" font-base="/fonts/fleet-footer-precise-v1/" art-width="2170" art-height="725" art-position="50% 50%" art-alt="An illustrated courtyard representing the DaddyRad workspaces." art-credit="Original illustration for DaddyRad">
@@ -154,6 +160,7 @@ fleet-footer-extension:not(:defined){display:block;padding:32px max(24px,calc((1
     <p class="series-footer-legal" data-fleet-footer-legal>macOS · Unified app in preparation</p>
   </footer>
 </fleet-footer-extension>
+<script src="/workbench.js" defer></script>
 <script src="/app-health-log.js" defer></script>
 <script
   defer
