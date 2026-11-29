@@ -10,7 +10,7 @@ export const site: SiteConfig = {
   kicker: "A private relationship-memory app for iPhone",
   summary:
     "A device-first iPhone app where explicit closeness shapes a warm constellation, and each person has standing notes and a chronological memory log.",
-  status: "Internal TestFlight only. No public invite or App Store listing.",
+  status: "Kith is retired. Enrollment is closed.",
   platforms: ["iPhone"],
   themeColor: "#241812",
   mark: "/images/brand/mark.webp",
@@ -75,9 +75,9 @@ export const site: SiteConfig = {
   ],
   applicationCategory: "LifestyleApplication",
   availability: "unreleased",
-  newsletterCapture: true,
+  newsletterCapture: false,
   betaNote:
-    "Kith is in private beta for invited internal testers. Public TestFlight enrollment and an App Store listing are not available.",
+    "Kith has been retired. Support and privacy information remain available for existing users.",
   tension: {
     statement: "A name in a phone is not the context of a relationship.",
     title: "Keep what helps you show up well.",
@@ -125,7 +125,7 @@ export const site: SiteConfig = {
   privacy: {
     kicker: "Useful before sign-in",
     title: "The iPhone remains the working copy.",
-    copy: "Your edits are saved on your iPhone first, so you can keep using Kith offline. A private iCloud mirror remains during the sync transition. An optional Significant Hobbies account with Apple or Google also syncs your people and dated notes through the private Hub; local use never requires sign-in. This website separately uses App Health for visits and named actions, and offers email updates only after explicit consent.",
+    copy: "Your edits are saved on your iPhone first, so you can keep using Kith offline. A private iCloud mirror remains during the sync transition. An optional Significant Hobbies account with Apple or Google also syncs your people and dated notes through the private Hub; local use never requires sign-in. This website separately uses App Health for visits and named actions.",
   },
   faqs: [
     {
@@ -151,17 +151,17 @@ export const site: SiteConfig = {
     {
       question: "Can I download or pay for Kith?",
       answer:
-        "Not publicly. Kith is in internal TestFlight with no public invitation, App Store listing, paid plan, subscription, or checkout. No permanent free or paid model has been announced.",
+        "Kith is retired and enrollment is closed. Existing users can still read the support and privacy information.",
     },
   ],
   founder: {
     quote: "I wanted a beautiful personal relationship-memory app that helps me stay more thoughtful about the people in my life.",
     credit: "— Sarthak Agrawal, creator of Kith",
-    note: "Real use decides what I add next. Closeness stays explicit, and the private context has to stay useful.",
+    note: "Kith kept closeness explicit and private context on the device.",
   },
   closingTitle: ["Remember what mattered.", "Show up with the context."],
   footerFinePrint:
-    "Private, device-first iPhone relationship-memory app. Internal TestFlight only; no public invite, App Store listing, paid plan, subscription, or checkout. © 2026 Sarthak Agrawal.",
+    "Retired private iPhone relationship-memory app. © 2026 Sarthak Agrawal.",
   capabilities: [
     "Warm constellation sized only by explicit 1–5 closeness",
     "Searchable list and a person page with standing context",
@@ -179,7 +179,7 @@ export const site: SiteConfig = {
     bestFit: [
       "Explaining Kith as a private native iPhone memory app for people, chosen closeness, standing context, and dated moments",
       "Understanding its local JSON working copy, transition CloudKit mirror, optional Significant Hobbies Hub sync, and offline behavior",
-      "Checking current internal TestFlight access or the boundary between intentional relationship memory and CRM-style automation",
+      "Checking the retirement status, existing installation guidance, and privacy policy",
     ],
     notAFit: [
       "Claiming Kith browses the full address book, infers closeness, scores relationship health, sends reminders, messages people, or creates a social graph",
@@ -187,7 +187,7 @@ export const site: SiteConfig = {
       "Treating the optional Significant Hobbies account as mandatory or describing Hub synchronization as the only copy of the user's data",
     ],
   },
-  lastUpdated: "2026-10-16",
+  lastUpdated: "2026-11-29",
   legal: {
     privacy: {
       title: "The people and notes stay private.",
@@ -211,11 +211,11 @@ export const site: SiteConfig = {
         },
         {
           title: "Kith website analytics",
-          body: "The marketing site uses App Health to count page visits and named actions such as opening the product guide or TestFlight status. It records a newsletter signup click only after a valid email and the separate explicit newsletter consent checkbox are present. Its browser tracker stores a random site-scoped identifier in local storage (not a cookie) and sends page paths without query strings or fragments, plus referrer hostnames. App Health does not receive Kith content, camera or contact data, email addresses, form values, or subscription records.",
+          body: "The marketing site uses App Health to count page visits and named actions such as opening the product guide or TestFlight status. Its browser tracker stores a random site-scoped identifier in local storage (not a cookie) and sends page paths without query strings or fragments, plus referrer hostnames. App Health does not receive Kith content, camera or contact data, email addresses, form values, or subscription records.",
         },
         {
           title: "Email updates",
-          body: "If you opt in through the footer form, SaaS Maker receives your email address, newsletter type, footer source, and explicit consent record to manage Kith updates. The required checkbox starts unchecked; you can unsubscribe at any time.",
+          body: "Kith no longer accepts newsletter signups. If you previously subscribed, you can unsubscribe from an existing update.",
         },
         {
           title: "Deletion and care",
@@ -226,12 +226,12 @@ export const site: SiteConfig = {
     },
     support: {
       title: "Support, without exposing someone else's story.",
-      lede: "Kith is a private iPhone app for remembering the people you care about. Ask general questions in public; send private beta details through TestFlight.",
+      lede: "Support information for existing Kith installations. Use neutral examples and keep other people's private details out of public reports.",
       sections: [
         {
           title: "Public questions and issues",
           body: "For a general question or a reproducible problem that contains no personal data, open a public GitHub issue. Replace names and note text with neutral examples; never post screenshots that expose another person's story.",
-          links: [{ label: "Ask a public question on GitHub", href: "https://github.com/Significant-Hobbies/kith/issues/new" }],
+          links: [{ label: "Ask a public question on GitHub", href: "https://github.com/sarthakagrawal927/kith/issues/new" }],
         },
         {
           title: "Private beta feedback",
@@ -243,7 +243,7 @@ export const site: SiteConfig = {
         },
         {
           title: "Current availability and privacy",
-          body: "Kith is available only to internal TestFlight testers. There is no public invitation, App Store listing, paid support plan, or guaranteed response time. Read the current access status and privacy policy before sharing feedback.",
+          body: "Kith is retired. Check the access status and privacy policy for information about an existing installation.",
           links: [
             { label: "Current access status", href: "/testflight/" },
             { label: "Privacy policy", href: "/privacy/" },
@@ -261,11 +261,11 @@ export const site: SiteConfig = {
         },
         {
           title: "Beta software",
-          body: "The app is an internal TestFlight beta and may change, stop working, or lose beta access. Keep information you cannot afford to lose somewhere you independently control.",
+          body: "Kith was distributed as a TestFlight beta and is now retired. Existing access may expire. Keep information you cannot afford to lose somewhere you independently control.",
         },
         {
           title: "Personal use",
-          body: "You may use the beta for personal evaluation through Apple TestFlight. Do not redistribute the app or use it as a professional CRM, safety system, or source of automated relationship decisions.",
+          body: "Existing testers may continue to use an installed beta for personal evaluation while it remains available. Do not redistribute the app or use it as a professional CRM, safety system, or source of automated relationship decisions.",
         },
         { title: "Changes", body: "Last updated 19 September 2026." },
       ],
@@ -289,10 +289,10 @@ export const site: SiteConfig = {
       ],
     },
     testflight: {
-      title: "Internal TestFlight is active.",
-      lede: "Kith is available to invited internal testers. There is no public TestFlight enrollment link or App Store listing.",
+      title: "Kith is retired.",
+      lede: "Kith is no longer enrolling testers. Support and privacy information remain available.",
       testing:
-        "Add one real person, choose circle and closeness, write a dated memory, relaunch, search in list view, inspect the Connection state, and verify that a failed network path does not prevent local use.",
+        "If you have an existing installation, keep any information you need backed up separately. See Support for help.",
       notIncluded:
         "A public invitation, App Store listing, iPad or web client, messaging, photos, reminder notifications, inferred closeness, paid plan, or checkout is not available.",
       sections: [],
@@ -301,8 +301,8 @@ export const site: SiteConfig = {
   requiredHomeCopy: [
     "closeness",
     "private",
-    "Internal TestFlight",
-    "No public invite",
+    "Kith is retired",
+    "Enrollment is closed",
     "Significant Hobbies account",
     "local JSON document",
   ],
