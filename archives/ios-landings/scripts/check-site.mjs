@@ -213,7 +213,6 @@ const approvedFooterScripts = [
 const newsletterCaptureScript = "https://sassmaker.com/newsletter-capture.js?v=precise-b0adaa67";
 const newsletterProducts = new Set([
   "setline",
-  "kith",
   "motion",
   "browserdaddy",
   "contextdaddy",

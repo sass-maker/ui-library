@@ -1,8 +1,8 @@
 {
   "template": "gallery",
   "page": {
-    "title": "Kith — Remember the people you want to stay close to",
-    "description": "A private relationship-memory app for iPhone.",
+    "title": "Kith — Retirement and support",
+    "description": "Retirement, support and privacy information for the former Kith iPhone app.",
     "theme": "gallery",
     "icon": "images/brand/mark.webp",
     "assetBase": "/",
@@ -44,22 +44,22 @@
     }
   ],
   "headerAction": {
-    "label": "Beta status",
+    "label": "Access status",
     "href": "/testflight/"
   },
   "hero": {
     "eyebrow": "Kith for iPhone",
-    "title": "Remember the people you want to stay close to.",
-    "lede": "A place for how you met, what matters now, and the dated moments you do not want to forget, without turning care into a CRM.",
+    "title": "Kith is retired.",
+    "lede": "Enrollment is closed. Support and privacy information are still available for existing users.",
     "primary": {
-      "label": "See TestFlight status",
+      "label": "See access status",
       "href": "/testflight/"
     },
     "secondary": {
-      "label": "See the real app ›",
-      "href": "/#how-it-works"
+      "label": "Get support ›",
+      "href": "/support/"
     },
-    "note": "Internal TestFlight only. No public invite or App Store listing.",
+    "note": "Kith is retired. Enrollment is closed.",
     "backdrop": "images/story/kith-hero-v3.webp",
     "screen": {
       "src": "images/screens/constellation.webp",
@@ -218,22 +218,22 @@
     "id": "beta",
     "title": "Remember what mattered.\n*Show up with the context.*",
     "primary": {
-      "label": "See TestFlight status",
+      "label": "See access status",
       "href": "/testflight/"
     },
-    "note": "Internal TestFlight only. No public invite or App Store listing.",
+    "note": "Kith is retired. Enrollment is closed.",
     "image": "images/story/kith-closing-v3.webp",
     "credit": "Illustrative artwork"
   },
   "footer": {
-    "summary": "A private, device-first iPhone app for remembering the people you keep close. Internal TestFlight only.",
+    "summary": "A retired private, device-first iPhone app for remembering the people you keep close.",
     "links": [
       {
         "label": "Overview",
         "href": "/"
       },
       {
-        "label": "TestFlight",
+        "label": "Access status",
         "href": "/testflight/"
       },
       {
@@ -268,6 +268,6 @@
       "position": "100% 45%"
     },
     "catalogId": "kith",
-    "capture": "newsletter"
+    "capture": false
   }
 }
