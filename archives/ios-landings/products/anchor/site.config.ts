@@ -21,33 +21,33 @@ export const site: SiteConfig = {
   },
   sceneArtwork: { src: "/images/story/anchor-scene-v2.webp", alt: "A charcoal day folio with warm paper, a graphite bookmark and movable amber and coral schedule strips", width: 1536, height: 1024, caption: "Illustrative artwork · the plan can change, the record stays clear" },
   colorScheme: "dark",
-  hero: { image: "/images/screens/today.webp", alt: "Anchor Today showing a chronological day plan and the usual-week schedule action", caption: "Draw the day first: see open time, build the usual week, and keep today-only changes explicit.", width: 402, height: 874 },
+  hero: { image: "/images/screens/today.webp", alt: "Anchor’s schedule showing a chronological day plan and the usual-week schedule action", caption: "Draw the day first: see open time, build the usual week, and keep today-only changes explicit.", width: 402, height: 874 },
   illustration: { src: "/images/brand/day-doodle.svg", alt: "A hand-drawn character arranging the day while distractions wait in a basket" },
   gallery: [
-    { src: "/images/screens/today.webp", alt: "Anchor Today showing the day plan", width: 402, height: 874 },
+    { src: "/images/screens/today.webp", alt: "Anchor’s schedule showing the day plan", width: 402, height: 874 },
     { src: "/images/screens/session.webp", alt: "Anchor running a focus session", width: 400, height: 278 },
     { src: "/images/screens/resume-capture.webp", alt: "Anchor asking what pulled you away", width: 344, height: 400 },
     { src: "/images/screens/insights.webp", alt: "Anchor history comparing focus and interruptions", width: 400, height: 339 }
   ],
   applicationCategory: "ProductivityApplication",
   availability: "unreleased",
-  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=35",
+  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=38",
   macDownloadLabel: "Download notarized Mac beta",
-  betaNote: "Build 35 is available as a notarized Mac beta. In Today, open Review to compare your plan with what happened and see daily and weekly differences. Invite-only TestFlight is available to the existing internal testing group, and there is no public App Store listing yet. Distraction notes never enter the Hub, analytics, telemetry, or a cloud model.",
+  betaNote: "Build 38 is available as a notarized Mac beta. Today shows your checklist, next scheduled block, and Three Things. Set tomorrow’s priorities, revisit yesterday’s results, and see dated activity and trends in History. This build also fixes crashes when reopening the app.",
   tension: { statement: "A plan is only useful if it can survive reality.", title: "The gap is the useful part.", copy: "Anchor schedules the day, protects the current block, captures what changed, and gives that evidence back when you plan tomorrow." },
   chaptersKicker: "One daily loop",
   chaptersTitle: "Plan it. Live it. Learn.",
   chaptersLede: "Schedule the day, protect the current block, then review the difference without turning it into a score.",
   chapters: [
-    { name: "Plan", title: "Draw the day in time.", copy: "Today shows the day as a chronological rail, keeps gaps visible, and distinguishes a one-off adjustment from a change to the usual week.", image: "/images/screens/today.webp", alt: "Anchor Today day rail and usual-week schedule action", width: 402, height: 874 },
+    { name: "Plan", title: "Draw the day in time.", copy: "Today brings your checklist, next scheduled block, and Three Things together. Set tomorrow’s priorities and revisit yesterday’s results. Open Schedule to plan blocks and edit your usual week.", image: "/images/screens/today.webp", alt: "Anchor’s schedule and usual-week action", width: 402, height: 874 },
     { name: "Focus", title: "Protect the current block.", copy: "Anchor offers the current or next scheduled block, keeps time from the wall clock, and makes interruption capture immediate.", image: "/images/screens/session.webp", alt: "Anchor focus session", width: 400, height: 278 },
     { name: "Capture", title: "Name what moved the day.", copy: "Coming back captures the interruption. “Nothing, just a break” stays one key away.", image: "/images/screens/resume-capture.webp", alt: "Anchor resume capture", width: 344, height: 400 },
-    { name: "History", title: "Compare the plan with reality.", copy: "Deliberate changes, internal pulls, external interruptions, human needs, estimation errors, and unknown gaps stay distinct.", image: "/images/screens/insights.webp", alt: "Anchor history and interruption evidence", width: 400, height: 339 }
+    { name: "History", title: "Compare the plan with reality.", copy: "Browse dated activity and see trends across Three Things, checklist, schedule, habits, focus, and interruptions.", image: "/images/screens/insights.webp", alt: "Anchor history and interruption evidence", width: 400, height: 339 }
   ],
   fit: { kicker: "An honest fit", title: "A planner that takes divergence seriously.", yes: "Anchor fits if you want one place to schedule the day, focus on the present block, and learn why the plan changed.", no: "It is not a website blocker, a social productivity feed, or a moral score for how closely you followed a plan." },
-  privacy: { kicker: "Private by construction", title: "Your notes are not product telemetry.", copy: "Anchor works without an account. You can choose to share finished-session summaries with your account and separately approve planner sharing. Private interruption notes and integration credentials stay on your device." },
+  privacy: { kicker: "Private by construction", title: "Your notes sync through private iCloud.", copy: "Your planner, focus history, and distraction notes sync across your devices through your private iCloud database. Anchor stores distraction text in encrypted CloudKit fields. Tagging and summaries run on-device." },
   faqs: [
-    { question: "Do I need an account?", answer: "No. Anchor is fully usable without one. An optional Significant Hobbies account can hold finished-session summaries. Planner sharing is a separate choice that lets authorized assistants work with your approved plans." },
+    { question: "Do I need an account?", answer: "Yes. Anchor uses your Apple Account. Sign in with Apple on iPhone and iPad, and use the same iCloud account on Mac and Apple Watch." },
     { question: "Is it on the App Store?", answer: "Not yet. This site will not show Apple’s App Store badge until a live apps.apple.com page exists." },
     { question: "Can I download the Mac app?", answer: "Yes. The Mac beta is Developer ID signed, hardened, notarized by Apple, and requires macOS 26 or later." },
     { question: "Which devices?", answer: "Mac, iPhone, and Apple Watch. The landing uses real captures from those apps." }
@@ -55,26 +55,25 @@ export const site: SiteConfig = {
   founder: { quote: "I wanted the interruption filed before I had agreed to it.", credit: "— Sarthak Agrawal, creator of Anchor", note: "An independent app from Significant Hobbies." },
   closingTitle: ["Protect the present.", "Adapt tomorrow."],
   footerFinePrint: "A private day planner and focus timer, not a blocker. © 2026 Sarthak Agrawal.",
-  capabilities: ["Today: one-off and recurring plans", "Focus: wall-clock sessions and interruption capture", "Habits: patterns and concrete replacements", "History: planned-versus-lived review and export"],
-  boundaries: ["No account required", "Private interruption notes stay on this device", "No analytics or advertising SDK", "Not a website blocker", "Mac beta; not listed on the App Store yet"],
-  lastUpdated: "2026-11-08",
+  capabilities: ["Today with Three Things, checklist, and the next block", "Schedule with one-off and recurring plans", "Focus with interruption capture", "Habits with patterns and replacements", "History with dated activity, analytics, and export"],
+  boundaries: ["Apple Account required", "Private iCloud sync with encrypted note fields", "On-device tagging and summaries", "No app analytics or advertising SDK"],
+  lastUpdated: "2026-12-15",
   legal: {
-    privacy: { title: "Your private notes are not our data.", lede: "The Anchor app is local-first and uses no analytics or advertising SDK. It never sends distraction notes to Significant Hobbies, a cloud model, or telemetry. This website has separate, limited analytics described below.", sections: [
-      { title: "What Anchor stores", body: "Anchor stores your one-off and recurring plans, behavior selections and replacements, focus sessions, outcomes, and the distractions you write down. This is written to a database on your device." },
-      { title: "On your device", body: "The database lives in Anchor’s own container on your Mac, iPhone or Apple Watch." },
-      { title: "In your iCloud, if you use it", body: "When you’re signed in to iCloud, Anchor syncs planner and focus data through Apple’s CloudKit into your private database. That copy is held in your Apple account under Apple’s terms. Private interruption notes stay in a separate store on your device. Account sharing below is an independent choice." },
-      { title: "Optional Significant Hobbies Hub", body: "Anchor works fully without an account. Approving history for a connected account shares finished-session details, including goal, timing, outcome, interruption count, and ordinary session notes. Planner sharing requires separate approval for that account. It shares approved goals, projects, tags, schedule, habits, preferences, and device status so authorized assistants can read or edit shared data and request native actions. Shared schedules include calendar and reminder titles and details. New items created or imported on this device share automatically while enabled; unapproved items arriving from another device need approval. Private interruption notes, learned keywords, integration credentials, and external integration IDs are excluded. Turning sharing off or signing out stops future syncing from this device; copies already shared remain in the account until removed there." },
-      { title: "Distraction notes", body: "Private interruption text stays on the device where you captured it. It is never included in Hub sync, connected-assistant records, analytics, telemetry, or cloud-model requests." },
-      { title: "What the Anchor app does not do", body: "The app has no analytics, telemetry, crash-reporting SDK, advertising, advertising identifier, or cross-app tracking. No selling or advertising use of data. Optional account sharing serves your own history, planner, and explicitly authorized assistants." },
+    privacy: { title: "Your data in private iCloud.", lede: "Anchor keeps a copy of your data on your device and syncs through your private iCloud database. The app uses no analytics or advertising SDK. This website has its own limited analytics described below.", sections: [
+      { title: "What Anchor stores", body: "Anchor stores your priorities and completion history, checklists, one-off and recurring plans, habits, focus sessions, outcomes, and the distraction notes you capture." },
+      { title: "On your device", body: "Anchor keeps a database on your device so you can work offline. Integration credentials and system permissions are managed on each device." },
+      { title: "In your private iCloud", body: "Anchor uses your Apple Account and syncs planner and focus data through Apple CloudKit into your private database. Apple handles that copy under its terms. Use the same iCloud account across your devices to sync." },
+      { title: "Private notes", body: "Anchor stores distraction text and checklist notes in encrypted CloudKit fields in your private database. Anchor keeps those notes out of analytics, telemetry, and cloud-model requests." },
+      { title: "App data use", body: "The app has no analytics, telemetry, crash-reporting SDK, advertising identifier, or cross-app tracking. Significant Hobbies does not sell Anchor data or use it for advertising." },
       { title: "This website", body: "The landing page does not access your Anchor data. App Health collects website page views and named clicks on the Mac download and beta-status links, with basic referral and campaign information. It does not receive plans, focus sessions, or distraction notes. Hosting requests include ordinary connection data." },
-      { title: "Apple Intelligence", body: "Anchor uses Apple’s on-device foundation model to group goals into themes and sort distractions into categories, and to write an optional one-paragraph summary of a period. This runs entirely on your device through Apple’s Foundation Models framework. Tagging and summaries do not send your notes to Apple, to us, or to any cloud model. Private iCloud storage is described separately above. Where Apple Intelligence is unavailable — an ineligible device, the feature switched off, or on Apple Watch, where Apple ships no on-device model — Anchor falls back to built-in keyword rules that also run locally." },
-      { title: "Developer MCP tool", body: "Anchor’s source repository builds an optional local MCP server. The account MCP connection is separate: an assistant receives only the account data you approved for sharing, under revocable read or read/write authorization. Access tokens expire after one hour; a consented connection can renew them until revoked or expired. Device actions require an active native app and a valid device request; a queued request is not proof that the action happened. Your AI client’s own privacy policy governs data it receives." },
+      { title: "Apple Intelligence", body: "Anchor uses Apple’s Foundation Models framework on your device to group goals, categorise distractions, and write optional summaries. Built-in rules handle tagging locally where Apple Intelligence is unavailable." },
+      { title: "Developer MCP tool", body: "Anchor’s source repository includes an optional local MCP server. Your AI client’s privacy policy governs any data you choose to share with it." },
       { title: "Export", body: "You can export your history to Excel, CSV or JSON at any time. Exported files go wherever you save them, and are then yours to handle." },
-      { title: "Deleting your data", body: "You can stop future account sharing in Anchor Settings and revoke connected assistants. Copies already shared remain in your account until removed there. Settings also offers deletion of the connected Significant Hobbies account; this does not delete Anchor’s local or private iCloud library. To remove private CloudKit copies, delete Anchor’s data from iCloud in your device settings. For help with account data, contact hello@significanthobbies.com." },
-      { title: "Children", body: "Anchor is not directed at children under 13. The app has no advertising or analytics collection; the optional Hub connection is the only Anchor feature that uses account data." },
-      { title: "Changes", body: "If this policy changes, the revised version will be posted here with a new date. Distraction-note privacy and the absence of app analytics or advertising are product constraints, not temporary settings." },
+      { title: "Deleting your data", body: "You can delete items in Anchor. To remove the private CloudKit copy, use the iCloud storage settings for your Apple Account. Contact hello@significanthobbies.com for help with your data." },
+      { title: "Children", body: "Anchor is intended for people aged 13 and older." },
+      { title: "Changes", body: "We post revisions to this page with an updated date." },
       { title: "Contact", body: "Questions: hello@significanthobbies.com." },
-      { title: "Effective date", body: "Last updated 8 November 2026." }
+      { title: "Effective date", body: "Last updated 15 December 2026." }
     ]},
     support: { title: "Support, without a maze.", lede: "Email hello@significanthobbies.com and you’ll get a reply from the person who built it.", sections: [
       { title: "Does Anchor block apps or websites?", body: "No. Apple’s Screen Time blocking APIs exist only on iPhone and iPad — there is no macOS equivalent — so a blocker would work on half your devices and quietly fail on the rest. Anchor takes the other approach: capture the distraction in one keystroke and hand you back your goal. It also records honestly when a distraction won, which is what makes the analytics worth reading." },
@@ -93,7 +92,7 @@ export const site: SiteConfig = {
     accessibility: { title: "Access is part of the experience.", lede: "Native Apple accessibility, not a separate mode.", sections: [
       { title: "Current support", body: "VoiceOver, Dynamic Type, and Reduce Motion are tested on the principal flows." }
     ]},
-    testflight: { title: "The beta is taking shape.", lede: "We only link to Apple after the enrollment URL is verified.", testing: "Plan a day, start the current block, capture what moved it, and review the result in History. A notarized Mac build is available directly from this site.", notIncluded: "A public TestFlight enrollment URL and App Store listing are not ready.", sections: [] }
+    testflight: { title: "Anchor for iPhone and Watch.", lede: "TestFlight access is limited to existing internal testers.", testing: "The notarized Mac beta is available directly from this site.", notIncluded: "Public TestFlight enrollment and the App Store listing are pending.", sections: [] }
   },
   requiredHomeCopy: [],
   prohibitedClaims: ["available on the app store"]

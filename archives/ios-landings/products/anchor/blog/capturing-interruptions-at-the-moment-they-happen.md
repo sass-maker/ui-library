@@ -74,7 +74,7 @@ The goal is to separate estimation errors, deliberate replans, internal pulls, a
 ### The Absolute Necessity of Privacy
 When you capture a distraction exactly as it happens, you record raw, unfiltered thoughts. These notes might include sensitive work information or personal anxieties. Because of this, privacy is an absolute operational requirement.
 
-Distraction notes must never leave your device. They should not be sent to a cloud model for processing, analyzed by telemetry SDKs, or synced across opaque servers. Even when using advanced features like on-device intelligence (such as Apple Intelligence) to categorize distractions or summarize themes, the processing must happen strictly locally. Trust is the foundation of honest capture; if you fear your distraction notes are being read remotely, you will self-censor.
+Anchor syncs distraction notes across your devices through encrypted fields in your private iCloud database. Categorization and optional summaries run on-device. Read [Anchor’s privacy policy](/privacy/) for details.
 
 ## Practical Next Action
 The next time you sit down for a scheduled block of work, decide in advance exactly how you will capture the first interruption. If you are on a Mac, rehearse pressing `⌘⇧L` to park a distraction instantly. If you are away from your desk, plan to use your watch. When the distraction hits, capture it without leaving your context, and immediately return to your work.
