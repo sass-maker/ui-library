@@ -46,7 +46,7 @@ A realistic plan is only as useful as the evidence of why it changed. When sched
 
 Capturing an interruption should be immediate and context-aware. A quick keyboard shortcut on a Mac or a one-tap action on an Apple Watch can record a distraction as it happens. This capture mechanism should include a park-and-return confirmation, ensuring a passing thought is saved without derailing the focus block.
 
-This evidence collection must be handled with strict privacy constraints. Distraction notes and internal pulls are personal. In a privacy-first architecture, text notes never leave the local device. There should be no cloud model, no analytics SDK, and no telemetry reading the specifics of a user's interruptions. Any intelligence used to sort goals or distractions must run locally on the device itself.
+Distraction notes and internal pulls are personal. Anchor syncs notes through encrypted fields in your private iCloud database and categorises them on-device. See [Anchor’s privacy policy](/privacy/) for details.
 
 ## Evidence-Based Daily Review
 

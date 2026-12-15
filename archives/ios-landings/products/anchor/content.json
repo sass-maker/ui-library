@@ -54,7 +54,7 @@
   ],
   "headerAction": {
     "label": "Download for Mac",
-    "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=35"
+    "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=38"
   },
   "hero": {
     "eyebrow": "Plan. Focus. Adapt.",
@@ -62,7 +62,7 @@
     "lede": "A private day planner and focus timer for people moving between Mac, iPhone and Apple Watch who want to learn why the day they lived differed from the plan.",
     "primary": {
       "label": "Download notarized Mac beta",
-      "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=35"
+      "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=38"
     },
     "secondary": {
       "label": "See iPhone and Watch beta status ›",
@@ -71,7 +71,7 @@
     "note": "Invite-only TestFlight and notarized Mac beta. Requires macOS 26 or later.",
     "screen": {
       "src": "images/screens/today.webp",
-      "alt": "Anchor Today on iPhone: draw the day, build your usual week, and give the day one anchor"
+      "alt": "Anchor’s schedule on iPhone, with the day’s time blocks and an action to edit the usual week"
     },
     "backdrop": "images/story/anchor-hero-v3.webp"
   },
@@ -85,7 +85,7 @@
       "rows": [
         {
           "title": "Plan",
-          "body": "Today shows the day as a chronological rail, keeps gaps visible, and distinguishes a one-off adjustment from a change to the usual week."
+          "body": "Today brings your checklist, next scheduled block, and Three Things together. Set tomorrow’s priorities and revisit yesterday’s results. Schedule is where you plan blocks and edit your usual week."
         },
         {
           "title": "Focus",
@@ -97,7 +97,7 @@
         },
         {
           "title": "History",
-          "body": "Deliberate changes, internal pulls, external interruptions, human needs, estimation errors, and unknown gaps stay distinct."
+          "body": "Browse dated activity and see trends across Three Things, checklist, schedule, habits, focus, and interruptions."
         }
       ]
     },
@@ -105,8 +105,8 @@
       "kind": "statement",
       "id": "privacy",
       "eyebrow": "Private by construction",
-      "title": "Your notes are not *product telemetry.*",
-      "lede": "Anchor works without an account. You can choose to share finished-session summaries with your account and separately approve planner sharing. Private interruption notes and integration credentials stay on your device.",
+      "title": "Your notes sync through *private iCloud.*",
+      "lede": "Your planner, focus history, and distraction notes sync across your devices through your private iCloud database. Anchor stores distraction text in encrypted CloudKit fields. Tagging and summaries run on-device.",
       "aside": [
         {
           "title": "Anchor fits if",
@@ -125,7 +125,7 @@
       "items": [
         {
           "q": "Do I need an account?",
-          "a": "No. Anchor is fully usable without one. An optional Significant Hobbies account can hold finished-session summaries. Planner sharing is a separate choice that lets authorized assistants work with your approved plans."
+          "a": "Yes. Anchor uses your Apple Account. Sign in with Apple on iPhone and iPad, and use the same iCloud account on Mac and Apple Watch."
         },
         {
           "q": "Is it on the App Store?",
@@ -147,7 +147,7 @@
     "title": "Protect the present.\n*Adapt tomorrow.*",
     "primary": {
       "label": "Download notarized Mac beta",
-      "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=35"
+      "href": "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=38"
     },
     "note": "Invite-only TestFlight and notarized Mac beta. Not listed on the App Store yet.",
     "image": "images/story/anchor-closing-v3.webp",

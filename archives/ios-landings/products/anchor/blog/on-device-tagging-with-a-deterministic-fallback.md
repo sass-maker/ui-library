@@ -19,7 +19,7 @@ Anchor asks you to actively record what interrupted your focus. You might write 
 
 To build a useful "distraction leaderboard" that helps you adjust your workflow, the app needs to know that the first interruption is a digital message, the second is a physical person, and the third is a "rabbit hole".
 
-Traditional web apps solve this by sending the raw text to a cloud-based API and getting a structured JSON response back. But for Anchor, distraction notes never leave the device. Period. Therefore, we need a reliable way to classify this text locally, using only the resources available on the user's Mac, iPhone, or Apple Watch.
+Anchor classifies distraction text on-device. Notes sync through encrypted fields in your private iCloud database, and devices that lack Apple Intelligence can use built-in tagging rules.
 
 ## The primary path: Apple's on-device foundation model
 
