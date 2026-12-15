@@ -1,6 +1,6 @@
 ---
-title: "Why distraction notes should never leave the device"
-description: "When an app asks what pulled you away from your work, the answer is often personal. Here is why Anchor keeps your distraction notes strictly on your device."
+title: "How Anchor keeps distraction notes private across devices"
+description: "When an app asks what pulled you away from your work, the answer is often personal. Here is how Anchor syncs notes through private iCloud and processes them on-device."
 author: "Significant Hobbies"
 published: "2026-09-20"
 draft: false
@@ -13,9 +13,9 @@ When you sit down to work, you set a clear intention. The day is mapped out, and
 
 When a focus timer asks what pulled you away, a truthful answer requires vulnerability. The distraction note is a mirror reflecting your internal state, external pressures, and human needs. It is not merely a record of schedule divergence; it is the unfiltered context of your lived day.
 
-If you know this raw context is being packaged and transmitted to a remote server, a chilling effect immediately sets in. The instinct for self-preservation takes over. You stop writing "Overwhelmed by medical debt" and start writing "Financial admin." You stop writing "Spiraling about the project deadline" and start writing "Checking email." The moment telemetry enters the picture, the utility of the tool degrades because the data it collects becomes performative. You are no longer diagnosing your actual life; you are managing a public relations campaign for a cloud database.
+If you expect the app to collect this context for analytics, you may write less candidly. The instinct for self-preservation takes over. You stop writing "Overwhelmed by medical debt" and start writing "Financial admin." You stop writing "Spiraling about the project deadline" and start writing "Checking email." The moment telemetry enters the picture, the utility of the tool degrades because the data it collects becomes performative. You are no longer diagnosing your actual life; you are managing a public relations campaign for a cloud database.
 
-This is why distraction notes should never leave the device. A tool designed to help you genuinely understand your schedule divergence must guarantee that your most vulnerable admissions are protected. If the software cannot guarantee privacy, it cannot facilitate the honest causality required for meaningful pattern change. The psychological safety of local storage is a prerequisite for authentic self-reflection.
+Your distraction notes are for your own review. Anchor stores them in encrypted fields in your private iCloud database and runs tagging on your device.
 
 ## The Problem with Remote Productivity Tracking
 
@@ -29,11 +29,7 @@ When productivity tools prioritize cloud metrics over local utility, they fail a
 
 ## How Anchor Builds Local-First Intelligence
 
-Anchor is designed from the ground up with a strict, non-negotiable architectural constraint: distraction notes never leave the device. There is no cloud model, no embedded analytics SDK, and no background telemetry monitoring your behavior. Any code change that would send user text off-device is considered a severe product violation.
-
-This unyielding local-first mandate completely changes how the application must be built. If you cannot send text to a remote server for sophisticated processing, how do you provide the intelligent categorization, grouping, and review features modern users expect?
-
-The answer lies in utilizing on-device capabilities, pushing computation to the edge. Anchor uses Apple's on-device foundation models through its custom `TaggingService` to group and categorize distractions. When you type a note explaining why you paused your timer, the text is processed locally by the neural engine on your Mac, iPhone, or Apple Watch. The model identifies whether the pull was internal, external, or mixed, categorizing it into coherent themes without a single byte of narrative data ever leaving the physical hardware you hold in your hand.
+Anchor uses Apple’s on-device Foundation Models framework to categorise distractions and group goals. When you explain why you paused your timer, Anchor can use that context to suggest a category such as an internal pull or an external interruption. It runs on-device, including when a Mac or iPhone refines a note synced from Apple Watch.
 
 Because this intelligence runs strictly locally, it can fundamentally respect the explicit locks you place on your own data. If you manually set a category for a distraction—declaring definitively that a specific interruption was a necessary break—that choice is treated as an absolute lock. The automated tagger is strictly forbidden from overwriting a user-set category. The software serves your explicit intentions rather than overriding them with an algorithmic guess derived from a generalized dataset.
 
@@ -47,19 +43,9 @@ Anchor approaches this engineering challenge by treating on-device intelligence 
 
 This profound resilience ensures the application serves the user reliably in all conditions. You can start a focus session, park an unexpected interruption, and review your day's history whether you are connected to a Wi-Fi network or completely offline. Furthermore, the timing logic derives purely from the authoritative wall clock via the `TimeAccount` module, never from an incrementing tick counter that could easily drift across device sleep cycles or application relaunches.
 
-## Syncing the Structure, Isolating the Context
+## Syncing through private iCloud
 
-The uncompromising demand for absolute privacy does not eliminate the modern user's need for multi-device continuity. A person moving seamlessly between a Mac on their desk, an iPhone in their pocket, and an Apple Watch expects their scheduled blocks, active timers, and historical data to follow them flawlessly. The technical challenge is significant: how do you synchronize state across multiple devices without compromising the stringent privacy of the distraction notes?
-
-Anchor solves this complex problem by carefully and deliberately separating the structural metadata of a session from the intimate narrative context of the distraction.
-
-For seamless Apple-device continuity, Anchor relies entirely on SwiftData backed by private CloudKit databases. The data schema is intentionally designed to be fully CloudKit-compatible: every attribute has a default value or is marked optional, completely avoiding strict unique constraints that often break silent background synchronization. Because this synchronization data remains entirely within the user's private iCloud container, it is protected by the exact same robust encryption standards that safeguard personal messages and photos.
-
-However, when it comes to optional third-party integrations, the boundaries are drawn with absolute rigidity. Anchor offers an optional Significant Hobbies Hub synchronization, which allows users to view their session summaries on external platforms. But this synchronization is strictly bounded by code contracts. The payload transmitted to the Hub is limited exclusively to the structural metadata: the session goal, the start and end timestamps, the total focused duration, the final outcome, and the total count of interruptions.
-
-The raw distraction text itself—the intimate context detailing precisely why the session diverged—is explicitly excluded from this outbound payload. It never, under any circumstances, leaves the local device or the private, encrypted Apple storage container.
-
-This strict architectural separation ensures the user can benefit from a connected ecosystem without sacrificing their personal privacy. They can comfortably review their day's completion metrics on a centralized dashboard, secure in the knowledge that the specific reasons for their struggles remain locked safely on their own devices.
+Your schedule, priorities, checklists, focus sessions, and distraction notes can follow you across the devices on your Apple Account. Anchor uses SwiftData and Apple CloudKit for this. It keeps a local copy for offline use and stores private note text in encrypted fields in your private CloudKit database. Tagging and summaries run on your device. Read [Anchor’s privacy policy](/privacy/) for details.
 
 ## A Practical Next Action
 
