@@ -31,9 +31,9 @@ export const site: SiteConfig = {
   ],
   applicationCategory: "ProductivityApplication",
   availability: "unreleased",
-  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=38",
+  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=39",
   macDownloadLabel: "Download notarized Mac beta",
-  betaNote: "Build 38 is available as a notarized Mac beta. Today shows your checklist, next scheduled block, and Three Things. Set tomorrow’s priorities, revisit yesterday’s results, and see dated activity and trends in History. This build also fixes crashes when reopening the app.",
+  betaNote: "Build 39 is available as a notarized Mac beta. Bring timed events into Schedule from Apple Calendar, sync scheduled entries with Apple Reminders, and review your Three Things and checklist history by day.",
   tension: { statement: "A plan is only useful if it can survive reality.", title: "The gap is the useful part.", copy: "Anchor schedules the day, protects the current block, captures what changed, and gives that evidence back when you plan tomorrow." },
   chaptersKicker: "One daily loop",
   chaptersTitle: "Plan it. Live it. Learn.",
@@ -57,12 +57,14 @@ export const site: SiteConfig = {
   footerFinePrint: "A private day planner and focus timer, not a blocker. © 2026 Sarthak Agrawal.",
   capabilities: ["Today with Three Things, checklist, and the next block", "Schedule with one-off and recurring plans", "Focus with interruption capture", "Habits with patterns and replacements", "History with dated activity, analytics, and export"],
   boundaries: ["Apple Account required", "Private iCloud sync with encrypted note fields", "On-device tagging and summaries", "No app analytics or advertising SDK"],
-  lastUpdated: "2026-12-15",
+  lastUpdated: "2026-12-16",
   legal: {
     privacy: { title: "Your data in private iCloud.", lede: "Anchor keeps a copy of your data on your device and syncs through your private iCloud database. The app uses no analytics or advertising SDK. This website has its own limited analytics described below.", sections: [
       { title: "What Anchor stores", body: "Anchor stores your priorities and completion history, checklists, one-off and recurring plans, habits, focus sessions, outcomes, and the distraction notes you capture." },
       { title: "On your device", body: "Anchor keeps a database on your device so you can work offline. Integration credentials and system permissions are managed on each device." },
       { title: "In your private iCloud", body: "Anchor uses your Apple Account and syncs planner and focus data through Apple CloudKit into your private database. Apple handles that copy under its terms. Use the same iCloud account across your devices to sync." },
+      { title: "Apple Calendar", body: "If you allow access, Anchor reads timed events from the calendars you select on this device. Event titles, times and identifiers become part of your planner and can sync through your private iCloud database. Anchor does not change your calendars." },
+      { title: "Apple Reminders", body: "If you enable sync, Anchor sends scheduled entries for today and the next seven days to your chosen Reminders list. Completion changes sync both ways. You can choose whether to include entry details. Anyone with access to a shared list can see the reminders on it." },
       { title: "Private notes", body: "Anchor stores distraction text and checklist notes in encrypted CloudKit fields in your private database. Anchor keeps those notes out of analytics, telemetry, and cloud-model requests." },
       { title: "App data use", body: "The app has no analytics, telemetry, crash-reporting SDK, advertising identifier, or cross-app tracking. Significant Hobbies does not sell Anchor data or use it for advertising." },
       { title: "This website", body: "The landing page does not access your Anchor data. App Health collects website page views and named clicks on the Mac download and beta-status links, with basic referral and campaign information. It does not receive plans, focus sessions, or distraction notes. Hosting requests include ordinary connection data." },
@@ -73,7 +75,7 @@ export const site: SiteConfig = {
       { title: "Children", body: "Anchor is intended for people aged 13 and older." },
       { title: "Changes", body: "We post revisions to this page with an updated date." },
       { title: "Contact", body: "Questions: hello@significanthobbies.com." },
-      { title: "Effective date", body: "Last updated 15 December 2026." }
+      { title: "Effective date", body: "Last updated 16 December 2026." }
     ]},
     support: { title: "Support, without a maze.", lede: "Email hello@significanthobbies.com and you’ll get a reply from the person who built it.", sections: [
       { title: "Does Anchor block apps or websites?", body: "No. Apple’s Screen Time blocking APIs exist only on iPhone and iPad — there is no macOS equivalent — so a blocker would work on half your devices and quietly fail on the rest. Anchor takes the other approach: capture the distraction in one keystroke and hand you back your goal. It also records honestly when a distraction won, which is what makes the analytics worth reading." },
