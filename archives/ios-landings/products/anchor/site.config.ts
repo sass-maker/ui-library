@@ -31,7 +31,7 @@ export const site: SiteConfig = {
   ],
   applicationCategory: "ProductivityApplication",
   availability: "unreleased",
-  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=42",
+  macDownloadUrl: "https://anchor.significanthobbies.com/downloads/Anchor-1.0.dmg?build=43",
   macDownloadLabel: "Download notarized Mac beta",
   betaNote: "Build 39 is available as a notarized Mac beta. Bring timed events into Schedule from Apple Calendar, sync scheduled entries with Apple Reminders, and review your Three Things and checklist history by day.",
   tension: { statement: "A plan is only useful if it can survive reality.", title: "The gap is the useful part.", copy: "Anchor schedules the day, protects the current block, captures what changed, and gives that evidence back when you plan tomorrow." },
