@@ -57,12 +57,14 @@ export const site: SiteConfig = {
   footerFinePrint: "A private day planner and focus timer, not a blocker. © 2026 Sarthak Agrawal.",
   capabilities: ["Today with Three Things, checklist, and the next block", "Schedule with one-off and recurring plans", "Focus with interruption capture", "Habits with patterns and replacements", "History with dated activity, analytics, and export"],
   boundaries: ["Apple Account required", "Private iCloud sync with encrypted note fields", "On-device tagging and summaries", "No app analytics or advertising SDK"],
-  lastUpdated: "2026-12-16",
+  lastUpdated: "2026-12-23",
   legal: {
     privacy: { title: "Your data in private iCloud.", lede: "Anchor keeps a copy of your data on your device and syncs through your private iCloud database. The app uses no analytics or advertising SDK. This website has its own limited analytics described below.", sections: [
       { title: "What Anchor stores", body: "Anchor stores your priorities and completion history, checklists, one-off and recurring plans, habits, focus sessions, outcomes, and the distraction notes you capture." },
       { title: "On your device", body: "Anchor keeps a database on your device so you can work offline. Integration credentials and system permissions are managed on each device." },
       { title: "In your private iCloud", body: "Anchor uses your Apple Account and syncs planner and focus data through Apple CloudKit into your private database. Apple handles that copy under its terms. Use the same iCloud account across your devices to sync." },
+      { title: "Google Calendar", body: "If you connect Google, Anchor uses your email address and account ID to identify your account. It reads your calendar list so you can choose calendars, then imports timed events from those calendars into Today and Schedule. Anchor uses event titles, times, identifiers and cancellation status to show upcoming meetings and keep them current. It cannot change events in Google Calendar." },
+      { title: "Google data storage and sharing", body: "Anchor keeps Google sign-in tokens in your device’s Keychain and account and calendar selections on that device. Imported events become planner entries stored locally and synced through private iCloud. Sharing, exporting or syncing your planner with another service can include these entries. Disconnecting Google in calendar settings stops refreshes and removes the saved sign-in. Existing entries remain until you delete them in Anchor." },
       { title: "Apple Calendar", body: "If you allow access, Anchor reads timed events from the calendars you select on this device. Event titles, times and identifiers become part of your planner and can sync through your private iCloud database. Anchor does not change your calendars." },
       { title: "Apple Reminders", body: "If you enable sync, Anchor sends scheduled entries for today and the next seven days to your chosen Reminders list. Completion changes sync both ways. You can choose whether to include entry details. Anyone with access to a shared list can see the reminders on it." },
       { title: "Private notes", body: "Anchor stores distraction text and checklist notes in encrypted CloudKit fields in your private database. Anchor keeps those notes out of analytics, telemetry, and cloud-model requests." },
@@ -75,7 +77,7 @@ export const site: SiteConfig = {
       { title: "Children", body: "Anchor is intended for people aged 13 and older." },
       { title: "Changes", body: "We post revisions to this page with an updated date." },
       { title: "Contact", body: "Questions: hello@significanthobbies.com." },
-      { title: "Effective date", body: "Last updated 16 December 2026." }
+      { title: "Effective date", body: "Last updated 23 December 2026." }
     ]},
     support: { title: "Support, without a maze.", lede: "Email hello@significanthobbies.com and you’ll get a reply from the person who built it.", sections: [
       { title: "Does Anchor block apps or websites?", body: "No. Apple’s Screen Time blocking APIs exist only on iPhone and iPad — there is no macOS equivalent — so a blocker would work on half your devices and quietly fail on the rest. Anchor takes the other approach: capture the distraction in one keystroke and hand you back your goal. It also records honestly when a distraction won, which is what makes the analytics worth reading." },
