@@ -29,6 +29,13 @@ if (controls && workbench) {
     });
 
     if (animate) showCapture(index);
+    if (tabs[index].id === "tab-result") {
+      try {
+        window.appHealth?.track?.("demo_result_opened");
+      } catch {
+        // Telemetry must not interrupt keyboard focus or tab changes.
+      }
+    }
   }
 
   if (panels.every(Boolean)) {

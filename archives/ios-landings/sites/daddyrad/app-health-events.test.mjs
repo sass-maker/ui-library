@@ -112,3 +112,45 @@ test('same-tab CTA navigates after the 4.5 second fallback if flush hangs', asyn
   await pending;
   assert.deepEqual(harness.navigation, ['https://storage.daddyrad.com/']);
 });
+
+test('demo link tracks once without delaying the same-page jump', async () => {
+  const html = await readFile(new URL('./public/index.html', import.meta.url), 'utf8');
+  const hero = html.match(/<a class="hero-action"[^>]*>/)?.[0];
+  const name = hero?.match(/data-app-health-event="([^"]+)"/)?.[1];
+  assert.equal(name, 'demo_opened');
+  assert.match(hero, /href="#choose"/);
+  const harness = createHarness({ flush: () => assert.fail('same-page CTA should stay batched') });
+  const { event } = clickEvent({ link: {
+    href: 'https://daddyrad.com/#choose',
+    getAttribute: (attr) => ({ href: '#choose', 'data-app-health-event': name })[attr],
+  } });
+  harness.clickHandler(event);
+  assert.deepEqual(harness.tracked, ['demo_opened']);
+  assert.equal(event.defaultPrevented, false);
+  assert.deepEqual(harness.navigation, []);
+});
+
+test('workbench reports actual Result activations by keyboard and click, never initial render or repeats', async () => {
+  const script = await readFile(new URL('./public/workbench.js', import.meta.url), 'utf8');
+  const tracked = [];
+  const tabs = ['scan', 'review', 'result'].map((id) => ({
+    id: 'tab-' + id,
+    getAttribute: () => 'step-' + id,
+    setAttribute() {},
+    addEventListener(type, handler) { this[type] = handler; },
+    focus() {},
+  }));
+  const controls = { closest: () => ({}), querySelectorAll: () => tabs, setAttribute() {} };
+  vm.runInNewContext(script, {
+    window: { matchMedia: () => ({ matches: true }), appHealth: { track: (name) => tracked.push(name) } },
+    document: { querySelector: () => controls, getElementById: () => ({ setAttribute() {} }) },
+    IntersectionObserver: class { observe() {} },
+  });
+  assert.deepEqual(tracked, []);
+  tabs[0].keydown({ key: 'End', preventDefault() {} });
+  tabs[2].click({ detail: 1 });
+  assert.deepEqual(tracked, ['demo_result_opened']);
+  tabs[1].click({ detail: 1 });
+  tabs[2].click({ detail: 1 });
+  assert.deepEqual(tracked, ['demo_result_opened', 'demo_result_opened']);
+});

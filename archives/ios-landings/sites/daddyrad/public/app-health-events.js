@@ -6,7 +6,7 @@ document.addEventListener('click', function (event) {
   if (!name || !appHealth || typeof appHealth.track !== 'function') return;
 
   appHealth.track(name);
-  if (event.defaultPrevented) return;
+  if (event.defaultPrevented || (link.getAttribute('href') || '').startsWith('#')) return;
 
   var targetName = (link.getAttribute('target') || '').toLowerCase();
   var sameTabAnchor =
